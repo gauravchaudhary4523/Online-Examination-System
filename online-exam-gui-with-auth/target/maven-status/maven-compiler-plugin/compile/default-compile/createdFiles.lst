@@ -9,6 +9,7 @@ com\example\onlineexam\dao\SubjectDao.class
 com\example\onlineexam\db\Database.class
 com\example\onlineexam\model\Subject.class
 com\example\onlineexam\model\Exam.class
+com\example\onlineexam\servlet\ExamServlet.class
 com\example\onlineexam\ui\LoginRegisterView.class
 com\example\onlineexam\ui\ExamListView.class
 com\example\onlineexam\ui\LoginView.class
